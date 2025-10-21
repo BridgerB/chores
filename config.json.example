@@ -1,0 +1,13 @@
+{
+  "assignees": [
+    "Person 1",
+    "Person 2"
+  ],
+  "choreTypes": [
+    { "name": "Dishes", "emoji": "🍽️" },
+    { "name": "Trash", "emoji": "🗑️" },
+    { "name": "Litter", "emoji": "🐱" },
+    { "name": "Clean House", "emoji": "🧹" },
+    { "name": "Groceries", "emoji": "🛒" }
+  ]
+}
